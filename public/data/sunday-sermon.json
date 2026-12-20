@@ -1,5 +1,37 @@
 [
   {
+    "id": "sunday-sermon-yt-Pn86ypLiZzo",
+    "category": "sunday-sermon",
+    "title": "관악교회 주일예배 2026. 12.20",
+    "date": "2026-12-20",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Pn86ypLiZzo",
+    "youtubeVideoId": "Pn86ypLiZzo",
+    "scriptureReference": "",
+    "content": "",
+    "preacher": "",
+    "createdAt": "2026-12-20T00:00:00.000Z",
+    "updatedAt": "2026-12-20T00:00:00.000Z",
+    "sourceBoard": "youtube",
+    "sourcePostId": 0,
+    "attachments": []
+  },
+  {
+    "id": "sunday-sermon-yt-nPlEGQx-vT8",
+    "category": "sunday-sermon",
+    "title": "시편 124:1-8, \"여호와께서 우리 편에 계시지 아니하셨더라면\" 안광우 강도사 2026-12-20 주일오전예배 설교",
+    "date": "2026-12-20",
+    "youtubeUrl": "https://www.youtube.com/watch?v=nPlEGQx-vT8",
+    "youtubeVideoId": "nPlEGQx-vT8",
+    "scriptureReference": "시편 124:1-8",
+    "content": "",
+    "preacher": "",
+    "createdAt": "2026-12-20T00:00:00.000Z",
+    "updatedAt": "2026-12-20T00:00:00.000Z",
+    "sourceBoard": "youtube",
+    "sourcePostId": 0,
+    "attachments": []
+  },
+  {
     "id": "sunday-sermon-yt-fVMkamQQkww",
     "category": "sunday-sermon",
     "title": "관악교회 주일예배 2026. 12.13",
